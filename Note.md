@@ -65,6 +65,8 @@
 * OpenRTM-aist(M, i)
 * Elixir
 
+(出版したてホヤホヤの本をゴリゴリしてくスタイルもいいよね)
+
 次回ネタが決定した段階で、本プロジェクトの名称を Java 8 Workshop から何か適切な名前に変更予定 (代わりに Exercises リポジトリの名前を Java8Workshop に変更)。
 
 m: [mikan](/mikan), M: [MrBearing](/MrBearing), Y: [YuichiroSato](/YuichiroSato), n: [namichan0801](/namichan0801), L:[LagunaPresa](/LagunaPresa), i: [intptr-t](/intptr-t), s: [s-hosoai](/s-hosoai)
