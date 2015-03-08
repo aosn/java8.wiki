@@ -4,3 +4,4 @@ Welcome to the Java 8 Workshop wiki!
 * [[Schedule]]
 * [[Members]]
 * [[Note]]
+* [[Discussions]]
