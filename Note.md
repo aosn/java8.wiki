@@ -55,33 +55,6 @@
 * (m) StackOverflow 日本語版 [リンク](https://ja.stackoverflow.com/)
 * (L) BDD (振る舞い駆動開発) F/W: Spock (Groovy), Specs2 (Scala)
 
-### スピードアップ案
-
-* 合宿
-* 拡大版 (4時間とか)
-* コードレビュー簡略化
- * 見るのは1つか2つにする (順番制？誰かが選ぶ？)
-* 宿題化
- * 問題は宿題にする？
-
-### 親睦会 (番外編)
-
-* 合宿
- * 下呂温泉
- * 奄美大島
-
-### 次回ネタ提案
-
-* Scala (m)
-* Go (m)
-* Ceylon (m)
-* Haskell (Y,L,i)
-* Rust (i)
-* OpenRTM-aist(M, i)
-* Elixir
-
-(出版したてホヤホヤの本をゴリゴリしてくスタイルもいいよね)
-
 次回ネタが決定した段階で、本プロジェクトの名称を Java 8 Workshop から何か適切な名前に変更予定 (代わりに Exercises リポジトリの名前を Java8Workshop に変更)。
 
 m: [mikan](/mikan), M: [MrBearing](/MrBearing), Y: [YuichiroSato](/YuichiroSato), n: [namichan0801](/namichan0801), L:[LagunaPresa](/LagunaPresa), i: [intptr-t](/intptr-t), s: [s-hosoai](/s-hosoai)
