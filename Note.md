@@ -55,6 +55,15 @@
 * (m) StackOverflow 日本語版 [リンク](https://ja.stackoverflow.com/)
 * (L) BDD (振る舞い駆動開発) F/W: Spock (Groovy), Specs2 (Scala)
 
+### スピードアップ案
+
+* 合宿
+* 拡大版 (4時間とか)
+* コードレビュー簡略化
+ * 見るのは1つか2つにする (順番制？誰かが選ぶ？)
+* 宿題化
+ * 問題は宿題にする？
+
 ### 次回ネタ提案
 
 * Scala (m)
