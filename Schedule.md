@@ -20,7 +20,7 @@
 | 18 | 2015-03-22 21:00-23:00 | 6 [o o o - o o o] | 54 - 55   |                |
 | 19 | 2015-03-29 21:00-23:00 | 6 [o o o - o o o] |           |                |
 | 20 | 2015-04-05 21:00-23:00 | 5 [o x o - o o o] |           | 2-1            |
-| 21 | 2015-04-12 21:00-23:00 | 6 [o o o - o o o] |           |                |
+| 21 | 2015-04-12 21:00-23:00 | 6 [o o o - o o o] |           | 2-2, 2-3       |
 | 22 | 2015-04-19 21:00-23:00 | T.B.A.            |           |                |
 | 23 | 2015-04-26 21:00-23:00 | T.B.A.            |           |                |
 m: [mikan](/mikan), M: [MrBearing](/MrBearing), Y: [YuichiroSato](/YuichiroSato), n: [namichan0801](/namichan0801), L:[LagunaPresa](/LagunaPresa), i: [intptr-t](/intptr-t), s: [s-hosoai](/s-hosoai)
