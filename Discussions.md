@@ -25,7 +25,7 @@
 * Rust (i)
 * OpenRTM-aist(M, i)
 * Elixir
-* Kotlin
+* Kotlin (L)
 
 #### 書籍別
 
