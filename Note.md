@@ -5,7 +5,7 @@
 :arrow_right: [練習問題コード共有](/Java8Workshop/Exercises)
 
 * (原書正誤表) http://www.horstmann.com/java8/bugs.html
-* (訳書正誤表) http://www001.upp.so-net.ne.jp/yshibata/#ERRATA
+* (訳書正誤表) http://www001.upp.so-net.ne.jp/yshibata/myhomepage/errata/js8rierrata.html
 
 ### 第1章
 
