@@ -1,4 +1,4 @@
-|  # |     Date & Time (JST)  |  Att.[mMYnLis]    |   Pages   | Exercises Review   |
+|  # |     Date & Time (JST)  |  Att.[mMYnLis]    |   Pages   | Ex. Review         |
 |---:|:----------------------:|:-----------------:|:---------:|:-------------------|
 |  1 | 2014-11-23 21:00-23:00 | 5 [o x o o o o -] | 211 - 214 |                    |
 |  2 | 2014-11-30 21:00-23:00 | 4 [o o x x o o -] |           | 9-1,2              |
