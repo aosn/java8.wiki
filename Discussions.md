@@ -17,7 +17,7 @@
 * OpenRTM-aist(M, i)
 * Elixir
 * Kotlin (L)
-
+* ROS (M)
 #### 書籍別
 
 出版したてホヤホヤの本をゴリゴリしてくスタイルもいいよね。
