@@ -42,8 +42,8 @@
 | 40 | 2015-08-23 21:00-23:00 |   | T.B.A.  |           |                    |
 | 41 | 2015-08-30 21:00-23:00 |   | T.B.A.  |           |                    |
 | 42 | 2015-09-06 21:00-23:00 |   | T.B.A.  |           |                    |
-| 43 | 2015-09-13 15:00-23:59 |   | T.B.A.  |           |                    |
-| 44 | 2015-09-13 00:00-15:00 |   | T.B.A.  |           |                    |
+| 43 | 2015-09-12 ARIMA ONSEN |   | T.B.A.  |           |                    |
+| 44 | 2015-09-13 ARIMA ONSEN |   | T.B.A.  |           |                    |
 | 45 | 2015-09-20 21:00-23:00 |   | T.B.A.  |           |                    |
 | 46 | 2015-09-27 21:00-23:00 |   | T.B.A.  |           |                    |
 m: [mikan](/mikan), M: [MrBearing](/MrBearing), Y: [YuichiroSato](/YuichiroSato), n: [namichan0801](/namichan0801), L:[LagunaPresa](/LagunaPresa), i: [intptr-t](/intptr-t), s: [s-hosoai](/s-hosoai)
