@@ -15,7 +15,7 @@ LocalDate.ofYearDay(2015, 256)
 
 パイ山公園 ([地下鉄東出口5](http://www.city.kobe.lg.jp/life/access/transport/img/s03.gif)、または[阪急東口](http://www.hankyu.co.jp/station/sannomiya.html)の近く) [[Street View](https://www.google.co.jp/maps/@34.694359,135.19379,3a,75y,242.6h,87.06t/data=!3m6!1e1!3m4!1sDrPy9BS0jSdYkDF-2IWhNQ!2e0!7i13312!8i6656!6m1!1e1)]
 
-※正式名称: さんきたアモール広場
+※正式名称: さんきたアモーレ広場
 
 ##### 時刻
 
