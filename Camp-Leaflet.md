@@ -1,27 +1,45 @@
 えんそくのしおり
 ==============
 
-#### 日付
+#### 概要
+
+以下の日に向けて実施する1泊2日の合宿です。
 
 ```java
 LocalDate.ofYearDay(2015, 256)
 ```
 
+主な目的は、Java 8 本の残りを一斉消化することと、親睦を深めることです (参考: [README.md](/Java8Workshop/Exercises/blob/master/README.md))。
+
 #### 集合場所・時刻
 
-##### 場所
+集合場所・時刻は、**パイ山公園** (さんきたアモーレ広場) に **14:45** (JST) です。
 
-[34° 41′ 38″ N, 135° 11′ 37″ E](https://tools.wmflabs.org/geohack/geohack.php?params=34_41_38_N_135_11_37_E)
+地下鉄では[東出口5](http://www.city.kobe.lg.jp/life/access/transport/img/s03.gif)が、阪急では[東口](http://www.hankyu.co.jp/station/sannomiya.html)が、JRでは中央口が最寄りです。
 
-パイ山公園 ([地下鉄東出口5](http://www.city.kobe.lg.jp/life/access/transport/img/s03.gif)、または[阪急東口](http://www.hankyu.co.jp/station/sannomiya.html)の近く) [[Street View](https://www.google.co.jp/maps/@34.694359,135.19379,3a,75y,242.6h,87.06t/data=!3m6!1e1!3m4!1sDrPy9BS0jSdYkDF-2IWhNQ!2e0!7i13312!8i6656!6m1!1e1)]
+参考: [Street View](https://www.google.co.jp/maps/@34.694359,135.19379,3a,75y,242.6h,87.06t/data=!3m6!1e1!3m4!1sDrPy9BS0jSdYkDF-2IWhNQ!2e0!7i13312!8i6656!6m1!1e1), [GeoHack](https://tools.wmflabs.org/geohack/geohack.php?params=34_41_38_N_135_11_37_E)
 
-※正式名称: さんきたアモーレ広場
+#### 持ち物
 
-##### 時刻
+1. 携帯電話 (LINE ができるもの)
+2. 携帯電話の充電器
+3. ノートパソコン (JDK が動くもの)
+4. ノートパソコンの AC アダプタ
+5. 電源タップ
+6. 例の本 (電子版可)
+7. 現金約 25k (宿代 20k + 三宮〜有馬温泉の往復電車代 2k + 2日目昼食代 1k + 雑費 2k)
 
-14:45 JST
+#### 議題
 
-##### 集合後の移動ルート
+議題があればここに提案してください。カッコで提起者を示してください。
+
+* 次の勉強会テーマを決めたい (mikan)
+* この勉強会に (Java 8 勉強会ではない) 適当な名前をつけたい (mikan)
+ * 名前つけたらリポジトリ名も変えたい (mikan)
+
+##### 移動計画
+
+集合後、合宿場所である有馬温泉への移動ルートは以下の通りです。
 
 ```
 発着時間：14:53発 → 15:23着
@@ -50,16 +68,6 @@ LocalDate.ofYearDay(2015, 256)
 ■有馬温泉（神戸電鉄）    
 ```
 
-#### 持ち物
-
-1. 携帯電話 (LINE ができるもの)
-2. 携帯電話の充電器
-3. ノートパソコン (JDK が動くもの)
-4. ノートパソコンの AC アダプタ
-5. 電源タップ
-6. 例の本 (電子版可)
-7. 現金 (宿代 20k + 三宮〜温泉の往復電車代 2k + 2日目昼食代 1k + 雑費 2k)
-
 #### 備考
 
 1. おやつは ¥500 まで。
@@ -85,3 +93,7 @@ LocalDate.ofYearDay(2015, 256)
 ##### バナナはおやつに含まれますか？
 
 含まれません。
+
+##### プロジェクターはありますか？
+
+有馬せん。代わりに mikan がモバイルモニター ([ON-LAP 13″](http://www.tekwind.co.jp/products/GEC/entry_10919.php)) を持ち込む予定です。
