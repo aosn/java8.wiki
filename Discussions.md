@@ -28,11 +28,13 @@
 
 #### メンバー属性
 
-| Name         | Main 3 lang.            | Embedded | Web  | Business |
-|:-------------|:------------------------|:--------:|------|----------|
-| mikan        | Java Python Groovy      | ★☆☆      | ★☆☆ | ★★★ |
-| MrBearing    | Java C++ Python         |   | | | 
-| YuichiroSato | Java Scala lisp         |   | | |
-| LagnaPresa   | Scala Coffee TypeScript |   | | |
-| intptr-t     | C++ Python JavaScript   |   | | |
-| s-hosoai     | Java Ruby Xtend         |   | | |
+★ は興味ある度を示します。
+
+| Name         | Main 3 lang.            | Embedded | Web  | Business | Game |
+|:-------------|:------------------------|:--------:|------|----------|------|
+| mikan        | Java Python Groovy      | ★☆☆      | ★★★  | ★★★     | ★☆☆  |
+| MrBearing    | Java C++ Python         | ★★★      | ★★★  | ☆☆☆     | ★☆☆  |
+| YuichiroSato | Java Scala lisp         |   | | | |
+| LagnaPresa   | Scala Coffee TypeScript | ★☆☆     | ★★★   | ★★★     | ★★☆  |
+| intptr-t     | C++ Python JavaScript   | ★★☆     | ★★★   | ★★☆     | ★★☆  |
+| s-hosoai     | Java Ruby Xtend         | ★★★     | ★★☆   | ★★☆     | ★★☆  |
