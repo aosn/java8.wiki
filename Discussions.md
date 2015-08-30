@@ -29,7 +29,7 @@
 #### メンバー属性
 
 | Name         | Main 3 lang.            | Embedded | Web | Security |
-|:-------------|:-----------------------:|:--------:|-----|----------|
+|:-------------|:------------------------|:--------:|-----|----------|
 | mikan        | Java Python Groovy      |   | | |
 | MrBearing    | Java C++                |   | | | 
 | YuichiroSato | Java Scala lisp         |   | | |
