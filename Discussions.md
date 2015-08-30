@@ -24,3 +24,15 @@
 * [深層学習 (機械学習プロフェッショナルシリーズ)](http://www.amazon.co.jp/gp/product/4061529021/ref=pd_sim_14_2?ie=UTF8&refRID=0XNBK4JHW81SH8H1VVZ9)
 
 * [パターン認識と機械学習](http://www.amazon.co.jp/%E3%83%91%E3%82%BF%E3%83%BC%E3%83%B3%E8%AA%8D%E8%AD%98%E3%81%A8%E6%A9%9F%E6%A2%B0%E5%AD%A6%E7%BF%92-%E4%B8%8A-C-M-%E3%83%93%E3%82%B7%E3%83%A7%E3%83%83%E3%83%97/dp/4621061224)
+
+
+#### メンバー属性
+
+| Name         | Programming        | Embedded | Web | Network |
+|:-------------|:------------------:|:--------:|-----|---------|
+| mikan        | :heavy_check_mark: |   | | |
+| MrBearing    | :heavy_check_mark: |   | | | 
+| YuichiroSato | :heavy_check_mark: |   | | |
+| LagnaPresa   | :heavy_check_mark: |   | | |
+| intptr-t     | :heavy_check_mark: |   | | |
+| s-hosoai     | :heavy_check_mark: |   | | |
