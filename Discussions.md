@@ -9,12 +9,11 @@
 * 純粋関数系: Scala (m), Haskell (Y,L,i), Elixir
 * 実用系: Go (m), Ceylon (m), Kotlin (L)
 * Web 系: Rust (i)
-* 組み込み系: ROS (M)
 
 #### フレームワーク系
 
 * アプリ系: Spring Boot (M)
-* ロボット系: OpenRTM-aist(M, i)
+* ロボット系: OpenRTM-aist(M, i) ,ROS (M)
 
 #### 書籍別
 
