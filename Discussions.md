@@ -4,17 +4,24 @@
 
 ### 次回ネタ提案
 
-#### 言語別
+#### 言語系
 
-* Scala (m)
-* Go (m)
-* Ceylon (m)
-* Haskell (Y,L,i)
-* Rust (i)
-* OpenRTM-aist(M, i)
-* Elixir
-* Kotlin (L)
-* ROS (M)
+* 純粋関数系
+ * Scala (m)
+ * Haskell (Y,L,i)
+ * Elixir
+
+* 実用系
+ * Go (m)
+ * Ceylon (m)
+ * Kotlin (L)
+
+* Web 系
+ * Rust (i)
+
+* 組み込み系
+ * OpenRTM-aist(M, i)
+ * ROS (M)
 
 #### 書籍別
 
