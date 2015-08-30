@@ -30,12 +30,12 @@
 
 ★ は興味ある度を示します。
 
-| Name         | Main 3 lang.            | Embedded | Web  | Desktop  | Game |
-|:-------------|:------------------------|:--------:|:----:|:--------:|:----:|
-| mikan        | Java Python Groovy      | ★☆☆      | ★★★  | ★★☆     | ★☆☆  |
-| MrBearing    | Java C++ Python         | ★★★      | ★★★  | ★★☆     | ★☆☆  |
-| YuichiroSato | Java Scala lisp         |   | | | |
-| LagnaPresa   | Scala Coffee TypeScript | ★☆☆      | ★★★  | ★★☆     | ★★☆  |
-| intptr-t     | C++ Python JavaScript   | ★★☆      | ★★★  | ★☆☆     | ★★☆  |
-| s-hosoai     | Java Ruby Xtend         | ★★★      | ★★☆  | ★☆☆     | ★★☆  |
-| TOTAL        | -                       | 10       | 14    | 8       | 8    | 
+| Name         | Main 3 lang.                  | Embedded | Web  | Desktop  | Game |
+|:-------------|:------------------------------|:--------:|:----:|:--------:|:----:|
+| mikan        | Java Python Groovy            | ★☆☆      | ★★★  | ★★☆     | ★☆☆  |
+| MrBearing    | Java C++ Python               | ★★★      | ★★★  | ★★☆     | ★☆☆  |
+| YuichiroSato | Java Scala lisp               |   | | | |
+| LagnaPresa   | Scala CoffeeScript TypeScript | ★☆☆      | ★★★  | ★★☆     | ★★☆  |
+| intptr-t     | C++ Python JavaScript         | ★★☆      | ★★★  | ★☆☆     | ★★☆  |
+| s-hosoai     | Java Ruby Xtend               | ★★★      | ★★☆  | ★☆☆     | ★★☆  |
+| TOTAL        | -                             | 10       | 14    | 8       | 8    | 
