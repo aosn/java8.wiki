@@ -18,6 +18,10 @@
 
 * [p31] Stream.close は close が必要ないときは呼ばなくてもよい。JavaDoc にはこうかいてある「ほとんどすべてのストリーム・インスタンスは、実際には使用後にクローズする必要はありません。一般に、クローズが必要になるのは、入出力チャネルをソースに持つストリーム(Files.lines(Path, Charset)から返されるものなど)だけです。」 (参考: [JavaDoc](http://docs.oracle.com/javase/jp/8/api/java/util/stream/Stream.html))。
 
+### 第7章
+
+* **[ex1]** これはシンタックスエラーですね: https://twitter.com/Sh1bumi/status/562008866322677761
+
 ### 第9章
 
 * **[p212]**
