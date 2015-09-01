@@ -38,7 +38,7 @@
 | LagnaPresa   | Scala CoffeeScript TypeScript | ★☆☆      | ★★★  | ★★☆     | ★★☆  |
 | intptr-t     | C++ Python JavaScript         | ★★☆      | ★★★  | ★☆☆     | ★★☆  |
 | s-hosoai     | Java Ruby Xtend               | ★★★      | ★★☆  | ★☆☆     | ★★☆  |
-| TOTAL        | -                             | 10       | 14    | 8       | 8    | 
+| TOTAL        | -                             | 11       | 17    | 11       | 9    | 
 
 #### 積み本リスト
 
