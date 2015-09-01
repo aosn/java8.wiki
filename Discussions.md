@@ -34,7 +34,7 @@
 |:-------------|:------------------------------|:--------:|:----:|:--------:|:----:|
 | mikan        | Java Python Groovy            | ★☆☆      | ★★★  | ★★☆     | ★☆☆  |
 | MrBearing    | Java C++ Python               | ★★★      | ★★★  | ★★☆     | ★☆☆  |
-| YuichiroSato | Java Scala lisp               |   | | | |
+| YuichiroSato | Scala Haskell Lisp            | ★☆☆      | ★★★  | ★★★     | ★☆☆  |
 | LagnaPresa   | Scala CoffeeScript TypeScript | ★☆☆      | ★★★  | ★★☆     | ★★☆  |
 | intptr-t     | C++ Python JavaScript         | ★★☆      | ★★★  | ★☆☆     | ★★☆  |
 | s-hosoai     | Java Ruby Xtend               | ★★★      | ★★☆  | ★☆☆     | ★★☆  |
