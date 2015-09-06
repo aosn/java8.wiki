@@ -72,6 +72,8 @@ LocalDate.ofYearDay(2015, 256)
 
 京コンピューター前駅に 12:40 集合！
 
+参加予定: s-hosoai, MrBearing
+
 #### 備考
 
 1. おやつは ¥500 まで。
