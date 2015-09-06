@@ -72,7 +72,7 @@ LocalDate.ofYearDay(2015, 256)
 
 京コンピューター前駅に 12:40 集合！
 
-参加予定: s-hosoai, MrBearing
+参加予定: L, m, h, M
 
 #### 備考
 
