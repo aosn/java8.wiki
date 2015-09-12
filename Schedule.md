@@ -42,6 +42,6 @@
 | 40 | 2015-08-23 21:00-23:00 | 6 | ooo-ooo | 161 - 167 | 6-5,9              |
 | 41 | 2015-08-30 21:00-23:00 | 5 | oox-ooo | 168 - 179 | 7-1                |
 | 42 | 2015-09-06 21:00-23:00 | 6 | ooo-ooo | 179 - 216 |                    |
-| 43 | 2015-09-12 Arima Onsen |   | T.B.A.  |           |                    |
+| 43 | 2015-09-12 Arima Onsen | 6 | ooo-ooo |           | 8-1,2,3            |
 |    | PROGRAMMER'S DAY       |   |         |           |                    |
 m: [mikan](/mikan), M: [MrBearing](/MrBearing), Y: [YuichiroSato](/YuichiroSato), n: [namichan0801](/namichan0801), L:[LagunaPresa](/LagunaPresa), i: [intptr-t](/intptr-t), s: [s-hosoai](/s-hosoai)
