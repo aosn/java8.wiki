@@ -9,7 +9,7 @@
 LocalDate.ofYearDay(2015, 256)
 ```
 
-主な目的は、Java 8 本の残りを一斉消化することと、親睦を深めることです (参考: [README.md](/Java8Workshop/Exercises/blob/master/README.md))。
+主な目的は、Java 8 本の残りを一斉消化することと、親睦を深めることです (参考: [README.md](/aosn/java8/blob/master/README.md))。
 
 #### 集合場所・時刻
 
